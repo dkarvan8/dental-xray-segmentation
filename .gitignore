@@ -1,0 +1,10 @@
+nnunet_env/
+nnUNet_results/
+nnUNet_preprocessed/
+nnUNet_raw/
+__pycache__/
+*.pth
+*.zip
+*.npz
+*.log
+*.b2nd
